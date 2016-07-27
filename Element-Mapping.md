@@ -14,5 +14,5 @@ _heading href_ | ``response['results']['bindings'][0]['dbsect']['value']``
 ** Page: **
 ``http://oireachtas.ie/debates/{house}/{date}``
 
-|Element|Data|
-|-|-|
+Element | Data
+------------ | -------------
