@@ -36,5 +36,5 @@ _speaker quill URI | root//akn:TLCPerson[@eId=substring(//akn:speech/@by, 2)]/@h
 ![speaker info role](https://github.com/Oireachtas/api/blob/master/resources/speaker-info-role.PNG "speaker-info-role") | root//akn:TLCRole[@eId=substring(//akn:speech/@as, 2)]/@showAs
 ![debate paragraph](https://github.com/Oireachtas/api/blob/master/resources/debate-paragraph.PNG "debate-paragraph") | speech/akn:p
 _debate paragraph reference ID_ | speech/akn:p/@eId
-_debate procedural text | debate/akn:summary
+_debate procedural text_ | debate/akn:summary
 _debate procedural text reference ID_ | debate/akn:summary
