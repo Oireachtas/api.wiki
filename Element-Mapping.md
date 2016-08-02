@@ -24,17 +24,17 @@ _heading href_ | ``response['results']['bindings'][0]['dbsect']['value']``
 
 Element | Data
 ------------ | -------------
-![debate chamber](https://github.com/Oireachtas/api/blob/master/resources/debate-heading.PNG debate-chamber) | root//akn:preface/akn:block[@name='proponent_ga']/akn:docProponent/text()
-![debate date](https://github.com/Oireachtas/api/blob/master/resources/debate-heading.PNG debate-date) | root/
-![debate heading](https://github.com/Oireachtas/api/blob/master/resources/debate-heading.PNG debate-heading) | root//akn:debateSection/akn:heading/text()
+![debate chamber](https://github.com/Oireachtas/api/blob/master/resources/debate-heading.PNG "debate-chamber") | root//akn:preface/akn:block[@name='proponent_ga']/akn:docProponent/text()
+![debate date](https://github.com/Oireachtas/api/blob/master/resources/debate-heading.PNG "debate-date") | root/
+![debate heading](https://github.com/Oireachtas/api/blob/master/resources/debate-heading.PNG "debate-heading") | root//akn:debateSection/akn:heading/text()
 _debate heading ID_ | root//akn:debateSection[./akn:heading]/@eId
-![speaker quill text](https://github.com/Oireachtas/api/blob/master/resources/speaker-quill.PNG speaker-quill) | dbsect/akn:speech/akn:from/text()
+![speaker quill text](https://github.com/Oireachtas/api/blob/master/resources/speaker-quill.PNG "speaker-quill") | dbsect/akn:speech/akn:from/text()
 _speaker quill ID_ | dbsect/akn:speech/@eId
 _speaker quill URI | root//akn:TLCPerson[@eId=substring(//akn:speech/@by, 2)]/@href
-![Minister uri](https://github.com/Oireachtas/api/blob/master/resources/minister-quill.PNG minister-quill) | root//akn:TLCRole[@eId=substring(//akn:speech/@as, 2)]/@href
-![speaker info name](https://github.com/Oireachtas/api/blob/master/resources/speaker-info-name.PNG speaker-info-name) | root//akn:TLCPerson[@eId=substring(//akn:speech/@by, 2)]/@showAs
-![speaker info role](https://github.com/Oireachtas/api/blob/master/resources/speaker-info-role.PNG speaker-info-role) | root//akn:TLCRole[@eId=substring(//akn:speech/@as, 2)]/@showAs
-![debate paragraph](https://github.com/Oireachtas/api/blob/master/resources/debate-paragraph.PNG debate-paragraph) | speech/akn:p
+![Minister uri](https://github.com/Oireachtas/api/blob/master/resources/minister-quill.PNG "minister-quill") | root//akn:TLCRole[@eId=substring(//akn:speech/@as, 2)]/@href
+![speaker info name](https://github.com/Oireachtas/api/blob/master/resources/speaker-info-name.PNG "speaker-info-name") | root//akn:TLCPerson[@eId=substring(//akn:speech/@by, 2)]/@showAs
+![speaker info role](https://github.com/Oireachtas/api/blob/master/resources/speaker-info-role.PNG "speaker-info-role") | root//akn:TLCRole[@eId=substring(//akn:speech/@as, 2)]/@showAs
+![debate paragraph](https://github.com/Oireachtas/api/blob/master/resources/debate-paragraph.PNG "debate-paragraph") | speech/akn:p
 _debate paragraph reference ID_ | speech/akn:p/@eId
 _debate procedural text | debate/akn:summary
 _debate procedural text reference ID_ | debate/akn:summary
