@@ -22,6 +22,8 @@ _heading href_ | ``response['results']['bindings'][0]['dbsect']['value']``
 
 ``http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD13``
 
+See https://github.com/Oireachtas/ontology/blob/master/debates/AK-dail-2015-11-12-v2.xml for an example Debates XML file.
+
 Element | Data
 ------------ | -------------
 ![debate chamber](https://github.com/Oireachtas/api/blob/master/resources/debate-chamber.PNG "debate-chamber") | root//akn:preface/akn:block[@name='proponent_ga']/akn:docProponent/text()
