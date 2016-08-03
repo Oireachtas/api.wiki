@@ -28,7 +28,7 @@ Element | Data
 ------------ | -------------
 ![debate chamber](https://github.com/Oireachtas/api/blob/master/resources/debate-chamber.PNG "debate-chamber") | root//akn:preface/akn:block[@name='proponent_ga']/akn:docProponent/text()
 ![debate date](https://github.com/Oireachtas/api/blob/master/resources/debate-date.PNG "debate-date") | root//akn:preface/akn:block[@name='date_en']/akn:docDate/text() **OR** root//akn:preface/akn:block[@name='date_en']/akn:docDate/@date
-![debate date](https://github.com/Oireachtas/api/blob/master/resources/debate-date.PNG "debate-date") | root//akn:preface/akn:block[@name='date_en']/akn:docDate/text() **OR** root//akn:preface/akn:block[@name='date_en']/akn:docDate/@date
+![debates page last update](https://github.com/Oireachtas/api/blob/master/resources/debates-page-last-update.PNG "debates-page-last-update") | root//akn:FRBRManifestation/akn:FRBRdate/@date
 ![debate heading](https://github.com/Oireachtas/api/blob/master/resources/debate-heading.PNG "debate-heading") | root//akn:debateSection/akn:heading/text()
 _debate heading anchor value_ | root//akn:debateSection[./akn:heading]/@eId
 ![speaker quill text](https://github.com/Oireachtas/api/blob/master/resources/speaker-quill.PNG "speaker-quill") | dbsect/akn:speech/akn:from/text()
