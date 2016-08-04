@@ -1,4 +1,4 @@
-# Debates Page (D.B. 1.1.1)
+# Debates Page API (D.B. 1.1.1)
 
 
 ##  Query
