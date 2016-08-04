@@ -1,5 +1,5 @@
 # Oireachtas API documentation
 
-1. [List Debates](debates-list)
-2. [Debate Page](debate-page)
+1. [Debates list, filter and search API](Debates-List,-Filter-and-Search-API)
+2. [Debate Page API](debate-page)
 3. [Element mappings](Element-Mapping)
