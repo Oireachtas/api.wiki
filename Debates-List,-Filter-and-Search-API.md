@@ -1,11 +1,11 @@
-## Debates List, Filter and Search API (D.B. 1.0)
+# Debates List, Filter and Search API (D.B. 1.0)
 
 1. [Query](#query)
 2. [Response Fields](#response-fields)
 3. [Sample Response](#sample-response)
 
 
-### Query
+## Query
 
 The user enters the URL:
 
@@ -68,7 +68,7 @@ Optional | "date" (default).
 Optional | "asc" or "desc" (default).
 
 
-### Response Fields
+## Response Fields
 
 Field | Data type | Occurs | Content | Default
 ---|---|---|---|----
@@ -100,7 +100,7 @@ context | string (TBD) | 0-1 | The context of a successful text search query | -
 parentDebateSection | dict (uri [1], showAs [1]) | 0-1 | For nested debates (sub-headings), the parent debateSection | -
 
 
-### Sample Response
+## Sample Response
 
 Sample response below, full response can be downloaded from:
 
