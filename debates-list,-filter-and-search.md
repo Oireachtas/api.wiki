@@ -1,7 +1,11 @@
 ## Debates List, Filter and Search API (D.B. 1.0)
 
+1. [Query](#query)
+2. [Response Fields](#response-fields)
+3. [Sample Response](#sample-response)
 
-### Basic Query
+
+### Query
 
 The user enters the URL:
 
@@ -64,14 +68,10 @@ Optional | "date" (default).
 Optional | "asc" or "desc" (default).
 
 
-### Response
-
-Sample response below, full response can be downloaded from:
-
-https://github.com/Oireachtas/api/blob/master/data/debate-list.json
+### Response Fields
 
 Field | Data type | Occurs | Content | Default
----|---|---|---
+---|---|---|---|----
 head | dict | 1 | query metadata | -
 results | array (debateRecord[0+]) | 1 | query content | -
 chamber | dict (showAs [1], uri [1]) | 0-1 | house or committee | -
@@ -100,7 +100,11 @@ context | string (TBD) | 0-1 | The context of a successful text search query | -
 parentDebateSection | dict (uri [1], showAs [1]) | 0-1 | For nested debates (sub-headings), the parent debateSection | -
 
 
+### Sample Response
 
+Sample response below, full response can be downloaded from:
+
+https://github.com/Oireachtas/api/blob/master/data/debate-list.json
 
 
 
