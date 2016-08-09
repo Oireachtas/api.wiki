@@ -1,4 +1,4 @@
-# Debates List, Filter and Search API (D.B. 1.0)
+# Debates List, Filter and Search API
 
 1. [Query](#query)
 2. [Response Fields](#response-fields)
@@ -45,7 +45,11 @@ Optional | URI.
 
 ``as`` | Filter by speaker title.
 -----|-----
-Optional | URI.  
+Optional | URI.
+
+``filter`` | Filter by keyword.
+-----|-----
+Optional | 1+ strings separated by commas (","). 
 
 ``skip`` | skip n records.
 -----|-----
@@ -98,6 +102,8 @@ debateSection | dict (containsDebate [1], context [0-1], parentDebateSection [0-
 containsDebate | boolean | 1 | Whether debateSection has content (ie, ``<speech>``, ``<p>`` or ``<summary>`` elements) | -
 context | string (TBD) | 0-1 | The context of a successful text search query | -
 parentDebateSection | dict (uri [1], showAs [1]) | 0-1 | For nested debates (sub-headings), the parent debateSection | -
+filters | dict (filter [1+]) | 0+ | list of keywords applied to filter query | -
+filter | string | 1+ | an individual keyword filter | -
 
 
 ## Sample Response
