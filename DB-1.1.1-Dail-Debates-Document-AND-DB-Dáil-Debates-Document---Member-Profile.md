@@ -1,4 +1,5 @@
-# DB 1.1.1 DAIL DEBATES DOCUMENT AND DB Dáil Debates Document - Member Profile
+# DB 1.1.1 Dail Debates Document AND DB Dáil Debates Document - Member Profile
+
 
 1. [DB 1.1.1 DAIL DEBATES DOCUMENT](#db-111-dail-debates-document)
 
@@ -37,3 +38,19 @@ See https://github.com/Oireachtas/ontology/blob/master/debates/AK-dail-2015-11-1
 
 
 ## DB Dáil Debates Document Member Profile
+
+A call to the API in the format:
+
+``http://data.oireachtas.ie/member/{member ID}/{dail|seanad}/{nn}?start={date}&end={date}``
+
+will retrieve general information on the member and the houses (Dáil or Seanad), offices (eg. Ministers), political parties and constituencies he or she was a member of between those dates.
+
+
+| 1 | speaker info name              | root//akn:TLCPerson[@eId=substring(//akn:speech/@by, 2)]/@showAs                    | Mr. Tom Fleming                               | 
+|---|--------------------------------|-------------------------------------------------------------------------------------|-----------------------------------------------| 
+| 2 | speaker info role              | root//akn:TLCRole[@eId=substring(//akn:speech/@as, 2)]/@showAs                      | Minister for Arts, Heritage and the Gaeltacht | 
+| 3 | speaker info image             | ['member']['image']                                                                 |                                               | 
+| 4 | speaker info party name        | ['member']['memberships']['membership']['parties']['party']['showAs']               |                                               | 
+| 6 | speaker info party uri         | ['member']['memberships']['membership']['parties']['party']['uri']                  |                                               | 
+| 5 | speaker info constituency name | ['member']['memberships']['membership']['constituencies']['constituency']['showAs'] |                                               | 
+| 7 | speaker info constituency uri  | ['member']['memberships']['membership']['constituencies']['constituency']['uri']    |                                               | 
