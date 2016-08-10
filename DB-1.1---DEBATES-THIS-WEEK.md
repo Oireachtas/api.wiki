@@ -1,6 +1,6 @@
 ## DB 1.1 - DEBATES THIS WEEK
 
-``http://oireachtas.ie/debates/{house}``
+``http://oireachtas.ie/debates/{dail|seanad}``
 
 
 | No.  | Element               | Data                                                                                                                 | 
