@@ -1,8 +1,8 @@
 # DB 1.1.1 DAIL DEBATES DOCUMENT AND DB Dáil Debates Document - Member Profile
 
-1 [DB 1.1.1 DAIL DEBATES DOCUMENT](#DB-1.1.1-DAIL-DEBATES-DOCUMENT)
+1. [DB 1.1.1 DAIL DEBATES DOCUMENT](#db-111-dail-debates-document)
 
-2. [DB Dáil Debates Document Member Profile](#DB-Dáil-Debates-Document-Member-Profile
+2.  [DB Dáil Debates Document Member Profile](#db-dáil-debates-document-member-profile)
 
 ## DB 1.1.1 DAIL DEBATES DOCUMENT
 
