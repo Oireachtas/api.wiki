@@ -1,6 +1,6 @@
 ## DB 1.1.1 DAIL DEBATES DOCUMENT
 
-``http://oireachtas.ie/debates/{dail|seanad|committee name slug}/{date}``
+``http://oireachtas.ie/debates/{dail|seanad|committee-name-slug}/{date}``
 
 ``root`` below refers to the root node for the XML file returned in the response.
 ``dbsect`` refers to a node address relative to its parent debateSection element
